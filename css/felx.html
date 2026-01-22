@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .container {
+            display: flex;
+            flex-direction: column;
+            /* row-reverse는 오른쪽에 붙어있지만 
+            column-reverse는 밑에 끝이 없어서 top쪽으로 붙어있음
+            reverse 쓰면 시작점도 반대로 바뀜(flex-s/e에서만, 그냥 s/e는 안바뀜)
+            밑으로 붙이고 싶을 땐, .contatiner에 height를 설정해 한계를 정하면 됨
+            마찬가지로, 타 정렬 관계에서도, 한계가 있어야 원하는 대로 설정 가능
+             */
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+        }
+        .item {
+            width: 80px;
+            height: 80px;
+            background-color: skyblue;
+            border: 1px solid black;
+            /* display: flex;
+            justify-content: center;
+            align-items: center; */
+        }
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <!-- .containter -->
+    <div class="container">
+
+        <!-- .item*3 -->
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+    </div>
+</body>
+    
+</html>
